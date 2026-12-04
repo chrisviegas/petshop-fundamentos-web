@@ -1,16 +1,29 @@
 # Patas & Amigos - Petshop
 
-Projeto da disciplina **Fundamentos de Sistemas Web** (PUCRS Online) - Fase 1.
+Projeto da disciplina **Fundamentos de Sistemas Web** (PUCRS Online).
 
-Site de um petshop fictício, feito apenas com **HTML** (sem CSS, Bootstrap ou JavaScript, conforme o enunciado da Fase 1).
+Site de um petshop fictício. Na Fase 1 foi feito só com HTML. Na Fase 2 foram adicionados **CSS/Bootstrap**, **JavaScript**, formulários de cadastro e agendamento e recursos de acessibilidade.
 
 ## Páginas
 
-- `index.html` - Início (apresentação do petshop)
-- `produtos.html` - Produtos nas 3 categorias (acessórios, rações não perecíveis, higiene e limpeza), com foto, descrição e valor
+- `index.html` - Início (carrossel e saudação dinâmica)
+- `produtos.html` - Produtos nas 3 categorias, com foto, descrição e valor
 - `servicos.html` - Serviços de banho e tosa, com e sem tele-busca
-- `ajuda.html` - Arquivo de ajuda descrevendo as funcionalidades do site
-- `imagens/` - Imagens usadas nas páginas
+- `cadastro.html` - Formulário de cadastro do cliente e do pet
+- `agendamento.html` - Agendamento de serviço com calendário
+- `ajuda.html` - Funcionalidades do site e ajustes feitos na Fase 2
+
+## Pastas
+
+- `css/estilo.css` - estilos próprios da loja (além do Bootstrap)
+- `js/script.js` - funções em JavaScript (saudação, relógio, validação dos formulários)
+- `imagens/` - imagens usadas nas páginas
+
+## Tecnologias
+
+- HTML5
+- CSS3 e Bootstrap 5 (via CDN)
+- JavaScript
 
 ## Como ver o site
 

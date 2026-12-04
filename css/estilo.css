@@ -1,0 +1,85 @@
+/* estilo.css
+   Estilos próprios do site Patas & Amigos (Fase 2).
+   Usado junto com o Bootstrap: o Bootstrap cuida da estrutura (grid, navbar,
+   carrossel) e este arquivo ajusta as cores e alguns detalhes da loja. */
+
+/* Cores do petshop reunidas num lugar só, pra ficar fácil de trocar */
+:root {
+  --cor-principal: #2f5597; /* azul da marca */
+  --cor-secundaria: #6aa84f; /* verde dos serviços */
+  --cor-clara: #f4f6fb;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background-color: var(--cor-clara);
+}
+
+/* Barra de navegação no tom da marca */
+.navbar-petshop {
+  background-color: var(--cor-principal);
+}
+
+/* Faz o nome e os links da navbar ficarem brancos e legíveis */
+.navbar-petshop .navbar-brand,
+.navbar-petshop .nav-link {
+  color: #ffffff;
+}
+
+.navbar-petshop .nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Cartões dos produtos e serviços */
+.card-produto {
+  height: 100%;
+}
+
+.card-produto .preco {
+  font-weight: bold;
+  color: var(--cor-secundaria);
+}
+
+/* Título das seções */
+.titulo-secao {
+  color: var(--cor-principal);
+  border-bottom: 3px solid var(--cor-secundaria);
+  padding-bottom: 6px;
+  margin-bottom: 20px;
+}
+
+/* Saudação que muda conforme a hora (preenchida pelo JavaScript) */
+#saudacao {
+  font-size: 1.1rem;
+}
+
+/* Rodapé escuro */
+footer {
+  background-color: var(--cor-principal);
+  color: #ffffff;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+/* Link "pular para o conteúdo" (acessibilidade): some fora do foco do teclado */
+.pular-conteudo {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px 12px;
+  z-index: 1000;
+}
+
+.pular-conteudo:focus {
+  left: 0; /* aparece quando o usuário navega pelo teclado */
+}
+
+/* Mensagem de confirmação dos formulários (mostrada pelo JavaScript) */
+.mensagem-ok {
+  display: none;
+}

@@ -2,70 +2,90 @@
 <html lang="pt-br">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Serviços - Patas &amp; Amigos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/estilo.css" rel="stylesheet">
 </head>
 <body>
 
+  <a href="#conteudo" class="pular-conteudo">Pular para o conteúdo</a>
+
   <header>
-    <img src="imagens/logo.svg" alt="Logo do petshop Patas e Amigos" width="150" height="112">
-    <h1>Patas &amp; Amigos</h1>
-    <nav>
-      <a href="index.html">Início</a> |
-      <a href="produtos.html">Produtos</a> |
-      <a href="servicos.html">Serviços</a> |
-      <a href="ajuda.html">Ajuda</a>
+    <nav class="navbar navbar-expand-lg navbar-petshop" aria-label="Menu principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="imagens/logo.svg" alt="Logotipo do petshop Patas e Amigos" width="40" height="30" class="me-2">
+          Patas &amp; Amigos
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir ou fechar o menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="servicos.html">Serviços</a></li>
+            <li class="nav-item"><a class="nav-link" href="cadastro.html">Cadastro</a></li>
+            <li class="nav-item"><a class="nav-link" href="agendamento.html">Agendamento</a></li>
+            <li class="nav-item"><a class="nav-link" href="ajuda.html">Ajuda</a></li>
+          </ul>
+        </div>
+      </div>
     </nav>
   </header>
 
-  <hr>
-
-  <main>
-    <h2>Nossos Serviços</h2>
+  <main id="conteudo" class="container my-4">
+    <h1 class="titulo-secao">Nossos Serviços</h1>
     <p>Oferecemos banho e tosa, com a opção de tele-busca (buscamos e levamos o seu pet em casa).</p>
 
-    <table border="1" cellpadding="8">
-      <tr>
-        <th>Foto</th>
-        <th>Serviço</th>
-        <th>Descrição</th>
-        <th>Tele-busca</th>
-        <th>Valor</th>
-      </tr>
-      <tr>
-        <td><img src="imagens/banho-tosa.svg" alt="Serviço de banho e tosa" width="200" height="150"></td>
-        <td>Banho e Tosa</td>
-        <td>Banho completo com secagem e tosa higiênica. Você traz e busca o pet na loja.</td>
-        <td>Não</td>
-        <td>R$ 70,00</td>
-      </tr>
-      <tr>
-        <td><img src="imagens/tele-busca.svg" alt="Serviço de banho e tosa com tele-busca" width="200" height="150"></td>
-        <td>Banho e Tosa com Tele-busca</td>
-        <td>O mesmo banho e tosa, mas buscamos o seu pet em casa e devolvemos depois do atendimento.</td>
-        <td>Sim</td>
-        <td>R$ 95,00</td>
-      </tr>
-    </table>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <div class="card card-produto">
+          <img src="imagens/banho-tosa.svg" class="card-img-top" alt="Serviço de banho e tosa na loja">
+          <div class="card-body">
+            <h2 class="h5">Banho e Tosa</h2>
+            <p>Banho completo com secagem e tosa higiênica. Você traz e busca o pet na loja.</p>
+            <p>Tele-busca: não</p>
+            <p class="preco">R$ 70,00</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card card-produto">
+          <img src="imagens/tele-busca.svg" class="card-img-top" alt="Serviço de banho e tosa com tele-busca">
+          <div class="card-body">
+            <h2 class="h5">Banho e Tosa com Tele-busca</h2>
+            <p>O mesmo banho e tosa, mas buscamos o seu pet em casa e devolvemos depois do atendimento.</p>
+            <p>Tele-busca: sim</p>
+            <p class="preco">R$ 95,00</p>
+          </div>
+        </div>
+      </div>
+    </div>
 
-    <h3>Como agendar</h3>
-    <p>Para agendar um serviço, entre em contato pelo telefone (51) 3000-0000 ou pelo e-mail contato@pataseamigos.com.br.</p>
-
-    <p><a href="produtos.html">&laquo; Voltar para os produtos</a></p>
+    <div class="alert alert-success mt-4" role="alert">
+      Para marcar um horário, use a página de <a href="agendamento.html" class="alert-link">Agendamento</a>.
+    </div>
   </main>
 
-  <hr>
-
-  <footer>
-    <h3>Patas &amp; Amigos</h3>
-    <p>Rua dos Animais, 123 - Porto Alegre/RS | Telefone: (51) 3000-0000 | E-mail: contato@pataseamigos.com.br</p>
-    <p>
-      <a href="index.html">Início</a> |
-      <a href="produtos.html">Produtos</a> |
-      <a href="servicos.html">Serviços</a> |
-      <a href="ajuda.html">Ajuda</a>
-    </p>
-    <p><small>Site desenvolvido por Christian Gabriel Conceição Viegas - Projeto da disciplina Fundamentos de Sistemas Web (PUCRS). Conteúdo fictício para fins acadêmicos.</small></p>
+  <footer class="py-4 mt-4">
+    <div class="container">
+      <h2 class="h5">Patas &amp; Amigos</h2>
+      <p class="mb-1">Rua dos Animais, 123 - Porto Alegre/RS | Telefone: (51) 3000-0000 | E-mail: contato@pataseamigos.com.br</p>
+      <p class="mb-1">
+        <a href="index.html">Início</a> |
+        <a href="produtos.html">Produtos</a> |
+        <a href="servicos.html">Serviços</a> |
+        <a href="cadastro.html">Cadastro</a> |
+        <a href="agendamento.html">Agendamento</a> |
+        <a href="ajuda.html">Ajuda</a>
+      </p>
+      <p class="mb-0"><small>Site desenvolvido por Christian Gabriel Conceição Viegas &copy; <span id="ano">2026</span> - Projeto da disciplina Fundamentos de Sistemas Web (PUCRS). Conteúdo fictício para fins acadêmicos.</small></p>
+    </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>
